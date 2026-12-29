@@ -1,2 +1,2 @@
 # novura-videos
-Finished videos of Pandemic 2027.
+Finished "In this town" story videos and the posting calendar (queue.json).
